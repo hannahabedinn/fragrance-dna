@@ -6,7 +6,7 @@ Graph-based analysis of perfume scent profiles, note communities, and fragrance 
 
 Fragrance DNA is a network analysis project that models perfumes, scent notes, and fragrance relationships as graphs. The goal is to study how perfumes are connected through shared scent profiles, identify structurally important notes, detect note communities, and build an explainable fragrance recommendation approach.
 
-This project was completed for **EECS 4414: Social Networks** at York University.
+This project was completed for **EECS 4414: Information Networks** at York University.
 
 ## Key Features
 
